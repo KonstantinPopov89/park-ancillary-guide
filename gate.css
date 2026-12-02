@@ -1,0 +1,152 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #151714;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.48;
+  -webkit-text-size-adjust: 100%;
+}
+
+.gate-shell {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.gate-shell[hidden], #app-mount[hidden] {
+  display: none !important;
+}
+
+.gate-card {
+  width: 100%;
+  max-width: 520px;
+  border-top: 2px solid #151714;
+  border-bottom: 1px solid rgba(21, 23, 20, 0.22);
+  padding: 22px 0 20px;
+}
+
+.gate-eyebrow {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(21, 23, 20, 0.65);
+}
+
+.gate-title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.gate-sub {
+  margin: 10px 0 18px;
+  color: rgba(21, 23, 20, 0.72);
+  font-size: 14.5px;
+}
+
+.gate-form {
+  display: grid;
+  gap: 10px;
+}
+
+.gate-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(21, 23, 20, 0.7);
+}
+
+.gate-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.gate-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid rgba(21, 23, 20, 0.38);
+  border-radius: 0;
+  background: #ffffff;
+  color: #151714;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.gate-row button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #151714;
+  border-radius: 0;
+  background: #151714;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.gate-row button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.gate-row input:focus-visible,
+.gate-row button:focus-visible,
+.gate-remember input:focus-visible {
+  outline: 2px solid #24577d;
+  outline-offset: 2px;
+}
+
+.gate-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  font-size: 13.5px;
+  color: rgba(21, 23, 20, 0.78);
+  cursor: pointer;
+  user-select: none;
+}
+
+.gate-error {
+  margin: 0;
+  min-height: 20px;
+  font-size: 13.5px;
+  color: #b53a27;
+}
+
+.gate-meta {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(21, 23, 20, 0.14);
+  font-size: 12px;
+  color: rgba(21, 23, 20, 0.6);
+}
+
+.vault-logout {
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+@media (max-width: 560px) {
+  .gate-row {
+    flex-direction: column;
+  }
+  .gate-row button {
+    width: 100%;
+  }
+}

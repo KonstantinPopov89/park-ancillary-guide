@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Дополнительные заработки парка</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Справочник допзаработков парка: подбор услуг, экономика и реестр парков. Вход по паролю.">
+  <link rel="stylesheet" href="./gate.css">
+  <script src="./gate.js" defer></script>
+</head>
+<body>
+  <section class="gate-shell" id="access-gate" aria-labelledby="gate-title">
+    <main class="gate-card">
+      <p class="gate-eyebrow">Закрытый рабочий справочник</p>
+      <h1 class="gate-title" id="gate-title">Дополнительные заработки парка</h1>
+      <p class="gate-sub">Подбор услуг по ограничениям, разборы экономик и реестр парков. Введите пароль для просмотра.</p>
+
+      <form id="access-form" class="gate-form" autocomplete="off" novalidate>
+        <label class="gate-label" for="password-input">Пароль доступа</label>
+        <div class="gate-row">
+          <input id="password-input" name="password" type="password" autocomplete="current-password" spellcheck="false" placeholder="Введите пароль" required autofocus>
+          <button id="unlock-btn" type="submit">Открыть справочник</button>
+        </div>
+        <label class="gate-remember">
+          <input id="remember-check" type="checkbox">
+          <span>Запомнить на этом устройстве</span>
+        </label>
+        <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+      </form>
+
+      <p class="gate-meta">AES-256-GCM · данные расшифровываются только в вашем браузере</p>
+    </main>
+  </section>
+
+  <div id="app-mount" hidden></div>
+</body>
+</html>
